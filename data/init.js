@@ -15,8 +15,7 @@ main().then((result)=>{
 })
 async function main(){
 
-    let url="mongodb+srv://vijaysinghal004_db_user:sGB6Q1hLEglQ9n4o@cluster0.mzftzeq.mongodb.net/";
-    // let url=process.env.MONGO_URL;
+let url = "mongodb+srv://vijaysinghal004_db_user:sGB6Q1hLEglQ9n4o@cluster0.mzftzeq.mongodb.net/crimeDB";    // let url=process.env.MONGO_URL;
     await mongoose.connect(url);
 
 }
