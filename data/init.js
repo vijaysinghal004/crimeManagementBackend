@@ -15,7 +15,7 @@ main().then((result)=>{
 })
 async function main(){
 
-    let url="mongodb://localhost:27017/new2";
+    let url="mongodb+srv://vijaysinghal004_db_user:sGB6Q1hLEglQ9n4o@cluster0.mzftzeq.mongodb.net/";
     // let url=process.env.MONGO_URL;
     await mongoose.connect(url);
 
